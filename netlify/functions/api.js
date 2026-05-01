@@ -10,7 +10,6 @@ function json(statusCode, payload, headers = {}) {
     },
   })
 }
-
 async function parseBody(event) {
   if (!event.body) {
     return {}
